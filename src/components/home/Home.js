@@ -43,7 +43,9 @@ export default function Home() {
                 <div className="media">
                   <img src={logo} alt="logo" className="img-size-50 mr-3 img-circle" />
                   <div class="media-body">
-                    <h1 className="m-0">Dashboard </h1>
+                    <h1 className="m-0">Dashboard réalisé par Mme Oumaima Kadri, <br/>
+                      Matière: Data Visualisation et projet SD, <br/>
+                      Encadré par: M. Charfi  </h1>
                   </div>
                 </div>
               </div>
