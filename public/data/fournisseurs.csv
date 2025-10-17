@@ -1,0 +1,31 @@
+code_fournisseur,raison_sociale,contact,email,téléphone,adresse,ville,pays,date_contrat,statut
+F0001,Bodin Caron S.A.,Patrick Grondin-Bouvet,genevieve28@riviere.com,+33 (0)2 48 65 80 23,"51, boulevard Alexandria Martins",Alves-sur-Bernard,Mariannes du Nord (Îles),2021-11-11,Actif
+F0002,Leduc S.A.S.,Arthur-Honoré Bourgeois,jle-goff@bruneau.org,05 94 93 73 88,"7, rue Roger Durand",Massedan,Macau,2022-11-08,Actif
+F0003,Colas et Fils,Danielle Bonnet,gregoirepichon@baron.org,01 76 00 01 96,"367, rue de Durand",Martynec,Estonie,2023-01-04,Suspendu
+F0004,Lemaire,Thibault Benard,eleonore51@chauveau.com,+33 (0)2 48 65 28 62,"97, chemin Isabelle Michaud",Bergerboeuf,Bulgarie,2023-11-10,Actif
+F0005,Lecoq et Fils,Simone Vincent,denis40@devaux.net,+33 1 82 92 56 10,"679, rue de Arnaud",Saint Émile-les-Bains,Suriname,2025-01-21,Actif
+F0006,Sanchez,Julie Le Gonzalez,colettepetitjean@ferreira.fr,0139477716,"538, chemin Thibault Brunel",Sainte NicolasVille,Groenland,2022-05-19,Suspendu
+F0007,Bourdon S.A.R.L.,Émilie Labbé,ericgonzalez@lemaire.fr,05 56 14 59 93,boulevard de Lebreton,Deschamps,Allemagne,2021-03-20,Suspendu
+F0008,Buisson,Charles Adam,nathaliebaron@leleu.com,+33 (0)5 35 23 15 42,"94, rue Brigitte Mendès",Lebretonnec,Micronésie (États fédérés de),2022-11-08,Actif
+F0009,Blondel S.A.R.L.,Adrienne Royer,astridneveu@coste.com,+33 2 41 99 82 22,avenue Emmanuel Andre,Courtois,Indonésie,2022-05-30,Actif
+F0010,Maurice,Susanne Camus,lucie51@bouvet.fr,+33 4 70 83 59 00,"37, chemin Sébastien Fontaine",Coste,Rép. Dém. du Congo,2021-09-27,Suspendu
+F0011,Bonnet,Joséphine Couturier,jlefebvre@gallet.org,+33 6 23 62 96 71,"3, rue de Dumont",Sainte Danielle-sur-Mer,Saint Vincent et les Grenadines,2023-08-06,Actif
+F0012,Aubry,Étienne Martel,anastasieloiseau@arnaud.com,0354363994,"60, boulevard de Roussel",Sainte Margaretnec,Érythrée,2021-07-31,Suspendu
+F0013,Perret Olivier SA,Margaux-Céline Mendès,lefevrearnaude@lebrun.com,+33 (0)3 71 36 59 29,"43, chemin Lucy Gauthier",MaillardVille,Yougoslavie,2023-11-08,Suspendu
+F0014,Adam Pichon S.A.R.L.,Stéphane-Eugène Moulin,hlebrun@rousseau.com,+33 5 36 28 63 02,"24, avenue Roger",Da SilvaVille,El Salvador,2021-11-26,Actif
+F0015,Dos Santos Michaud S.A.S.,Émile Ledoux-Maillard,thomasmarchal@maurice.fr,+33 (0)3 86 75 92 13,"98, chemin de Diaz",Muller,Zaïre,2023-12-03,Actif
+F0016,Hamel S.A.R.L.,Gabrielle Gosselin,laurent48@mendes.com,02 50 33 03 42,"878, rue Seguin",VoisinVille,Montserrat,2025-05-20,Actif
+F0017,Bailly S.A.R.L.,Michel Valentin,rdumont@renaud.fr,0375081658,"83, rue Morel",Moulin,Guadeloupe,2023-10-11,Suspendu
+F0018,Martins Lefebvre S.A.S.,Gérard du Hamon,luce66@becker.fr,0458419137,"13, boulevard de Poirier",Seguin,Malaisie,2023-01-10,Suspendu
+F0019,Fontaine,Augustin Baron de la Guibert,eric84@marques.com,0222024089,"75, rue Marc Antoine",Barbe-les-Bains,Malawi,2021-05-11,Suspendu
+F0020,Pichon S.A.S.,Lucie Couturier,bodinconstance@loiseau.fr,06 99 86 03 86,"89, boulevard Margot Launay",Saint Lucy,Turks et Caïques (Îles),2022-03-13,Suspendu
+F0021,Imbert S.A.S.,Patrick Roy,martherenaud@garcia.net,+33 3 55 81 63 92,"264, rue Dupont",Sainte André,Jamaïque,2024-06-10,Suspendu
+F0022,Techer SARL,Odette de Hervé,paulette75@robert.fr,01 55 36 49 97,"46, avenue de Pages",Cohen,France,2024-10-25,Actif
+F0023,Legrand,Frédéric-Louis Pierre,charriersuzanne@paris.com,+33 (0)1 81 59 30 18,avenue Berthelot,Gaudin,Belgique,2024-08-09,Actif
+F0024,Lenoir,Andrée Lefebvre,aubryisaac@albert.org,03 59 11 33 04,"74, chemin Hélène Grégoire",Leroux-les-Bains,Libéria,2023-11-13,Actif
+F0025,Ferreira Maillet et Fils,Marthe Chartier,tmuller@colin.com,+33 4 65 84 16 33,rue Audrey Roche,Sainte Gilles,Bolivie,2021-05-02,Suspendu
+F0026,Buisson Valette S.A.S.,Suzanne Masse,jblot@hebert.com,0449470345,"87, rue de Schmitt",Guillet,Koweit,2022-11-13,Suspendu
+F0027,Thomas SARL,Zacharie Joly du Renard,philippine61@jacquet.com,05 86 86 41 78,"58, chemin Stéphane Tanguy",Bernier-les-Bains,Rwanda,2023-05-25,Actif
+F0028,Duval Menard SA,Gérard-Stéphane Buisson,william96@gay.fr,+33 (0)3 20 12 48 41,"95, rue Jacquet",Pottier,Bangladesh,2022-05-10,Actif
+F0029,Vidal,Claude Cohen de la Maillard,xavier51@bonnin.com,03 28 76 62 31,"78, rue Benoît Carpentier",Richard,Tchad,2023-02-04,Actif
+F0030,Lévy,Isaac de Lejeune,jacquetvincent@martins.fr,0638110739,"31, chemin Lévêque",Millet,Algérie,2024-06-30,Actif

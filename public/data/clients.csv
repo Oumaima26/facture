@@ -1,0 +1,81 @@
+code_client,nom_complet,type_client,email,téléphone,adresse,ville,pays,date_inscription,statut
+C0001,Émile Olivier,Particulier,laurenceaubert@example.org,+33 5 55 18 11 97,"185, rue de Allard",Sainte Maryse,Zimbabwe,2023-01-10,Actif
+C0002,Dominique de la Cousin,Entreprise,massonroland@example.org,+33 3 76 52 76 50,avenue de Chrétien,Sainte MargueriteBourg,Somalie,2024-11-03,Actif
+C0003,Matthieu du Sanchez,Particulier,michelleduval@example.com,+33 (0)2 35 98 97 34,rue de Seguin,Rocher,République centrafricaine,2025-05-06,Actif
+C0004,Isabelle Seguin,Particulier,trenault@example.com,08 05 19 58 95,"87, avenue de Grenier",Benarddan,Hong Kong,2024-04-11,Actif
+C0005,Dorothée Bègue,Entreprise,arnaude65@example.net,01 75 67 03 40,"457, chemin Dupuis",Sainte Henri,Belgique,2025-02-28,Actif
+C0006,Michèle Lenoir,Particulier,lejeunehenriette@example.net,+33 (0)5 40 01 03 71,avenue Legrand,Vallée-sur-Mer,Panama,2023-03-18,Actif
+C0007,Françoise Coste,Particulier,arthurmartel@example.net,0381600786,"18, boulevard Gérard",Pierre,Samoa,2023-06-01,Actif
+C0008,Antoinette Devaux-Benard,Particulier,christellepasquier@example.org,05 86 67 29 07,"75, boulevard Jules Guérin",Martel,Saint Vincent et les Grenadines,2024-03-31,Actif
+C0009,Timothée-Antoine Didier,Entreprise,fchauvin@example.org,0177854693,"75, rue de Aubert",Saint Emmanuel,Norfolk (Îles),2023-07-29,Actif
+C0010,Robert Lesage Le Louis,Entreprise,igarcia@example.net,+33 (0)6 31 25 87 06,"59, rue Pierre Leclercq",Dias,Nicaragua,2025-07-05,Inactif
+C0011,Nathalie Godard,Particulier,susan04@example.net,+33 (0)2 45 02 55 56,"38, chemin Samson",Sainte MargauxVille,République centrafricaine,2024-09-18,Actif
+C0012,Charlotte Petit,Entreprise,froussel@example.net,+33 1 75 79 79 00,"121, rue Boulay",Evrard-les-Bains,Vietnam,2022-12-25,Inactif
+C0013,Hortense Bodin,Entreprise,jeanneroger@example.net,+33 3 67 24 20 29,"884, rue Robert",Roger-la-Forêt,Grenade,2024-12-03,Actif
+C0014,Yves Thierry,Particulier,gerard63@example.org,+33 (0)5 36 67 92 47,"507, rue de Clément",Sainte Bernadette,Marshall (Îles),2025-03-28,Inactif
+C0015,Matthieu Martinez,Particulier,cbarthelemy@example.com,02 78 19 57 33,rue Alexandria Grondin,Robinboeuf,Sahara Occidental,2022-11-11,Actif
+C0016,Marianne Peltier du Bruneau,Entreprise,gabrielle58@example.net,02 43 29 39 05,"8, rue Simone Labbé",Lagarde,Yougoslavie,2023-12-23,Actif
+C0017,Denis Imbert,Entreprise,christophe66@example.org,+33 6 95 90 28 03,"648, rue Mathieu",Pereira-les-Bains,Gambie,2023-04-27,Inactif
+C0018,Luc Teixeira,Entreprise,mgirard@example.org,0362423428,boulevard de Chevalier,Ribeiro,Arménie,2024-03-31,Actif
+C0019,Adélaïde Payet,Entreprise,dlambert@example.org,+33 (0)2 52 36 68 68,"9, rue Célina Legros",Sainte Gilbert,Cook (Îles),2025-08-13,Actif
+C0020,Jean Loiseau,Entreprise,jacquesgomes@example.com,+33 6 05 45 74 92,"94, avenue Albert",Sainte MarianneBourg,Antilles néerlandaises,2023-06-18,Actif
+C0021,Alfred Royer,Entreprise,agnes71@example.org,02 22 93 32 22,"3, boulevard Schneider",Saint Michel,Vierges (Îles),2025-03-13,Inactif
+C0022,Madeleine Vasseur,Particulier,andre43@example.org,04 38 44 58 63,"35, boulevard Cousin",Cohen-sur-Tanguy,Cuba,2023-07-17,Actif
+C0023,Anne Le Bonneau,Particulier,xcollet@example.net,0582058891,"93, rue de Leroy",Le Gall-sur-Chevalier,Tunisie,2023-12-24,Actif
+C0024,Stéphanie Baudry,Entreprise,cvaillant@example.net,+33 (0)5 86 19 50 84,"5, rue Tristan Guillou",Seguin-sur-Mer,Kiribati,2023-05-12,Actif
+C0025,Claudine Monnier du Guillon,Particulier,eugene37@example.org,0257155548,boulevard de Le Gall,Sainte Sylvie,Dominique,2024-09-18,Actif
+C0026,Corinne Ruiz de Hoareau,Entreprise,guy48@example.com,+33 (0)2 97 84 34 82,"69, rue de Bernier",Bertrand-la-Forêt,Autriche,2025-04-03,Inactif
+C0027,William Munoz,Entreprise,roger08@example.org,+33 (0)5 18 45 60 09,"787, avenue de Goncalves",Boulanger-sur-Breton,Territoires français du sud,2022-12-23,Inactif
+C0028,Agathe Marie,Particulier,paullagarde@example.org,+33 (0)6 19 38 02 39,"268, rue Nicole Mendès",Jacques,"Corée, Sud",2025-02-16,Inactif
+C0029,Amélie Aubry-Vallet,Entreprise,besnardclemence@example.net,0170761284,"17, boulevard de Carre",Pelletiernec,Grenade,2025-09-30,Actif
+C0030,Frédérique du François,Entreprise,marthefaure@example.com,+33 5 46 14 31 48,"2, boulevard Guérin",De Sousa,Thailande,2023-03-02,Actif
+C0031,Émilie Martins,Particulier,elise83@example.net,02 28 96 70 90,"15, boulevard Roy",Pottierboeuf,Tuvalu,2025-01-15,Actif
+C0032,Agathe Perret-Lefèvre,Particulier,ulebrun@example.net,0188176028,"407, rue Nicole Gallet",Hubert-les-Bains,Sénégal,2025-05-20,Inactif
+C0033,Émilie Lefebvre,Entreprise,ablanchard@example.com,0134821574,rue de Devaux,Sainte Thibault,Biélorussie,2024-01-06,Inactif
+C0034,Henri-Victor Boyer,Particulier,thomasloiseau@example.net,+33 (0)3 28 92 49 07,"40, rue Lesage",Aubry,Liechtenstein,2025-07-18,Inactif
+C0035,Honoré Pinto,Particulier,alicefouquet@example.com,+33 1 30 35 51 18,rue de Ferrand,Diaz-les-Bains,Liechtenstein,2023-01-18,Actif
+C0036,Léon Voisin,Particulier,upottier@example.net,0379666762,"72, rue Verdier",Diallo-sur-Brunet,Saint Pierre et Miquelon,2024-11-20,Inactif
+C0037,Margot Lopes,Entreprise,josette66@example.org,+33 3 20 24 57 02,chemin Nicolas,Saint Élisabeth,Kirghizistan,2025-01-13,Inactif
+C0038,Antoine Bigot,Particulier,tgomes@example.net,03 58 82 96 39,"58, avenue Théophile Berger",Saint Jacqueline-les-Bains,Koweit,2025-05-10,Actif
+C0039,Valentine Pineau,Entreprise,martinezmichel@example.com,+33 1 70 26 82 67,"8, boulevard de Berthelot",LamyVille,Gabon,2025-10-09,Actif
+C0040,Cécile-Victoire Rodrigues,Entreprise,alexandrieleveque@example.org,0554376400,"884, chemin Foucher",Morelnec,Espagne,2023-10-16,Inactif
+C0041,Thibault Guillaume,Entreprise,julienrichard@example.org,0411063828,"75, avenue Boulay",Evrard,Territoires français du sud,2024-09-14,Actif
+C0042,Corinne Parent,Entreprise,gilbert29@example.org,0518157559,"108, avenue Richard",Millet-sur-Mer,Bolivie,2024-04-10,Actif
+C0043,Luc Lemonnier,Particulier,mhoareau@example.org,+33 2 85 96 10 09,"67, chemin Rossi",BenardBourg,Maurice,2024-02-27,Inactif
+C0044,Susan Morel,Entreprise,jeannine79@example.net,04 89 78 19 66,"3, boulevard Nathalie Verdier",Le Gall,Norfolk (Îles),2022-10-21,Inactif
+C0045,Véronique Diallo de Foucher,Entreprise,michele31@example.org,05 16 89 79 00,"128, rue de Charpentier",Lenoir,Sainte Hélène,2025-08-30,Actif
+C0046,Thierry de la Lemoine,Particulier,tbonnin@example.com,+33 (0)4 87 93 09 83,chemin de Robert,Nguyendan,Mariannes du Nord (Îles),2024-03-08,Inactif
+C0047,Monique-Susanne Merle,Particulier,annebecker@example.org,05 56 58 56 14,"9, rue de Bourgeois",Saint Dorothée,République tchèque,2024-05-12,Actif
+C0048,Bernard Prévost de Lopez,Particulier,gilbertblanchard@example.com,+33 2 28 90 22 29,avenue Chauveau,Simon,Cuba,2025-10-10,Actif
+C0049,Andrée Renault,Particulier,ebonnin@example.com,0558060769,"9, chemin Blondel",Normandboeuf,Sainte Lucie,2024-07-13,Inactif
+C0050,Philippine Simon-Vincent,Particulier,clemenceauger@example.org,0381148960,boulevard Stéphanie Guyot,Giraud-sur-Moreno,Thailande,2022-10-18,Inactif
+C0051,Alice Bernard,Entreprise,margotmace@example.net,+33 2 99 44 70 07,rue Leclerc,Saint Margot,Danemark,2024-04-06,Inactif
+C0052,Timothée de Lucas,Entreprise,lemoinejoseph@example.com,0471292984,rue Marcelle Carpentier,Dufour,Lettonie,2023-10-13,Actif
+C0053,Bertrand Berthelot,Particulier,jjacquet@example.net,0485436898,"148, rue Inès Alves",Perez-sur-Martins,Yemen,2025-09-09,Inactif
+C0054,Michel-Maurice Le Roux,Entreprise,laportejerome@example.com,0635335300,boulevard Capucine Roger,Robert,Saint Pierre et Miquelon,2022-12-07,Actif
+C0055,Gérard-Victor Leleu,Entreprise,nclement@example.net,+33 3 85 47 14 52,"762, rue Brigitte Valentin",Allardnec,Liechtenstein,2024-05-09,Inactif
+C0056,Guy Baudry-Pascal,Particulier,augustinmercier@example.org,0774710011,"4, chemin de Schneider",Perrin,Irak,2023-01-10,Inactif
+C0057,Marcel Lopez,Particulier,josettecollin@example.org,03 71 70 86 39,"13, rue Susan Allain",Guillon,Vierges britanniques (Îles),2024-06-07,Inactif
+C0058,Julien Vincent,Particulier,ndias@example.com,02 76 13 71 89,"923, avenue Jacob",Sainte Manonboeuf,Bahamas,2025-04-15,Actif
+C0059,Jacques Leleu,Entreprise,gilbert75@example.com,+33 (0)3 84 41 80 76,"670, rue Zoé Renault",Sainte Célina-la-Forêt,Timor,2023-04-27,Actif
+C0060,Jeanne Meunier-Deschamps,Particulier,hoaraubertrand@example.org,0479075652,"40, rue Pages",Boyerboeuf,Japon,2023-04-13,Inactif
+C0061,Antoine Garcia,Particulier,gadam@example.org,+33 3 76 53 03 04,"62, rue de Hernandez",Bouvet,Grèce,2023-03-03,Actif
+C0062,Alexandrie Schneider,Entreprise,xgregoire@example.com,02 47 06 79 36,chemin Martin Allain,Raynaud-sur-Renaud,Samoa,2025-08-31,Inactif
+C0063,Émile-Bertrand Evrard,Particulier,piresmathilde@example.com,04 63 78 38 86,"91, chemin Geneviève Roger",Richardboeuf,Samoa,2023-11-09,Actif
+C0064,Daniel Paris,Entreprise,kjourdan@example.org,+33 (0)2 52 33 17 58,chemin Vincent Gros,Andre,Porto Rico,2023-09-12,Inactif
+C0065,Robert Lucas,Particulier,jjoly@example.com,02 58 78 01 67,"117, chemin Alain Garnier",Augerdan,Estonie,2025-04-27,Actif
+C0066,Laetitia Poirier,Particulier,guy51@example.net,0768305930,avenue Valérie Lecomte,Lebrun,Somalie,2023-06-04,Actif
+C0067,Philippine Legrand,Particulier,moreaupenelope@example.net,+33 4 98 43 58 72,"68, chemin de Morin",Chartier,Nepal,2024-12-07,Inactif
+C0068,Zacharie Le Goff,Particulier,lopezfranck@example.org,01 53 70 22 18,"6, rue de Hebert",Diaz-sur-Becker,Paraguay,2025-08-02,Actif
+C0069,Alphonse Lemoine,Particulier,bbuisson@example.net,02 21 48 31 12,"43, chemin de Gay",Saint Hugues,Mauritanie,2024-07-09,Inactif
+C0070,Eugène Bourdon,Particulier,elisabethevrard@example.com,+33 (0)5 54 59 24 78,"156, rue de Bodin",Saint Nath,Cambodge,2024-07-13,Inactif
+C0071,Bernard Diallo,Entreprise,garciaemmanuelle@example.net,0381307053,"5, chemin de Bouchet",Hoarau,Singapour,2023-12-11,Actif
+C0072,Bertrand de Maillot,Particulier,tgeorges@example.net,0386936330,"6, rue Élodie Bousquet",Sainte Matthieuboeuf,Tuvalu,2025-06-12,Inactif
+C0073,Henriette Maillet,Entreprise,cleveque@example.com,0484942487,boulevard Gérard Marchand,Faivre,Nigeria,2024-07-10,Inactif
+C0074,Amélie Rodrigues,Entreprise,christophe40@example.org,05 57 92 77 00,"16, avenue Marcel Camus",Vidal,Guinée,2022-11-06,Inactif
+C0075,Arnaude Lemaire-Lecoq,Particulier,margauxblanchet@example.org,05 18 98 99 79,"557, rue Aurore Salmon",Masson,Anguilla,2023-01-18,Actif
+C0076,David Benard,Particulier,qraymond@example.net,05 57 99 04 25,"117, rue de Thierry",Joubert,Koweit,2023-01-19,Actif
+C0077,Zacharie Fischer,Entreprise,victoirebenard@example.org,+33 (0)3 39 79 33 16,"84, rue de Faure",Sainte Pierre-la-Forêt,Brunei,2024-08-16,Actif
+C0078,François Lopez,Particulier,guillaumechevallier@example.org,0257048689,"1, rue de Blot",Saint Benjamin-les-Bains,Maldives (Îles),2024-09-26,Actif
+C0079,Stéphane Gauthier,Particulier,alexdelannoy@example.org,0178331106,boulevard Pasquier,Saint Philippine,Guam,2024-02-26,Actif
+C0080,Henri Colas,Particulier,nclerc@example.net,0219109890,boulevard Richard Imbert,Sainte Honoré,Dominique,2023-01-31,Actif

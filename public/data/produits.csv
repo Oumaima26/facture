@@ -1,0 +1,201 @@
+code_produit,désignation,catégorie,sous_catégorie,prix_achat_ht,tva,prix_vente_ht,fournisseur,quantité,seuil_min,date_ajout,statut
+P0001,Contenir Peinture,Quincaillerie,Peinture,116.44,7,159.19,F0008,447,9,2023-12-17,Rupture
+P0002,Chez Outils,Quincaillerie,Outils,45.22,19,76.95,F0003,474,20,2024-02-06,Disponible
+P0003,Soulever Femme,Textile,Femme,387.68,13,675.13,F0006,194,5,2025-01-13,Rupture
+P0004,Haut Snacks,Alimentaire,Snacks,231.77,19,411.25,F0026,284,47,2024-04-24,Retiré
+P0005,Victime Homme,Textile,Homme,155.97,7,277.82,F0019,376,39,2023-11-16,Disponible
+P0006,Faim Boissons,Alimentaire,Boissons,44.86,13,67.37,F0028,271,15,2024-12-26,Disponible
+P0007,Roi Outils,Quincaillerie,Outils,681.82,7,1061.61,F0022,441,20,2024-01-24,Rupture
+P0008,Revoir Accessoires audio,Électronique,Accessoires audio,200.74,19,245.67,F0003,214,47,2025-06-26,Retiré
+P0009,Peuple Électricité,Quincaillerie,Électricité,256.51,13,339.25,F0023,160,20,2024-09-18,Rupture
+P0010,Ramener Homme,Textile,Homme,538.99,13,794.65,F0030,384,9,2025-07-27,Disponible
+P0011,Plein Enfant,Textile,Enfant,798.77,7,993.64,F0007,259,21,2025-08-05,Disponible
+P0012,Dix Boissons,Alimentaire,Boissons,704.02,13,965.21,F0015,426,39,2025-07-09,Retiré
+P0013,Vieillard Produits frais,Alimentaire,Produits frais,787.16,19,1194.41,F0022,418,40,2025-07-21,Rupture
+P0014,Riche Ordinateurs,Électronique,Ordinateurs,215.25,7,354.18,F0005,139,23,2025-06-06,Retiré
+P0015,Visage Informatique,Bureautique,Informatique,277.59,19,438.74,F0009,258,36,2024-03-18,Rupture
+P0016,Perte Ordinateurs,Électronique,Ordinateurs,509.26,13,624.58,F0011,394,13,2024-09-25,Retiré
+P0017,Agir Boissons,Alimentaire,Boissons,594.28,19,964.75,F0018,4,12,2025-09-13,Disponible
+P0018,Rayon Informatique,Bureautique,Informatique,33.64,13,52.13,F0005,220,13,2025-10-08,Disponible
+P0019,Élément Snacks,Alimentaire,Snacks,719.69,7,1251.8,F0007,349,20,2024-09-18,Retiré
+P0020,Briller Téléphones,Électronique,Téléphones,625.19,13,1115.53,F0024,79,20,2023-12-27,Disponible
+P0021,Marier Mobilier,Bureautique,Mobilier,24.71,19,43.36,F0026,476,31,2024-07-09,Retiré
+P0022,Changer Mobilier,Bureautique,Mobilier,131.56,19,166.4,F0028,19,35,2025-09-28,Disponible
+P0023,Interrompre Mobilier,Bureautique,Mobilier,282.98,7,377.43,F0022,98,30,2024-09-23,Rupture
+P0024,Grain Boissons,Alimentaire,Boissons,773.68,13,1091.42,F0017,204,48,2024-01-08,Retiré
+P0025,Inspirer Boissons,Alimentaire,Boissons,96.7,13,126.4,F0009,19,11,2023-12-20,Retiré
+P0026,Toucher Femme,Textile,Femme,584.19,13,853.99,F0017,59,29,2024-02-07,Retiré
+P0027,Écrire Mobilier,Bureautique,Mobilier,40.29,13,48.39,F0030,412,39,2024-04-27,Retiré
+P0028,Juste Mobilier,Bureautique,Mobilier,347.88,19,609.65,F0020,160,47,2024-01-14,Disponible
+P0029,Homme Produits frais,Alimentaire,Produits frais,250.88,13,350.16,F0023,151,40,2024-01-22,Disponible
+P0030,Son Mobilier,Bureautique,Mobilier,533.62,13,857.2,F0029,89,44,2025-06-08,Retiré
+P0031,Quarante Snacks,Alimentaire,Snacks,440.61,7,609.07,F0007,220,42,2024-02-24,Retiré
+P0032,Précéder Snacks,Alimentaire,Snacks,356.22,19,473.14,F0016,406,15,2025-10-01,Retiré
+P0033,Juger Téléphones,Électronique,Téléphones,414.78,19,651.85,F0003,419,20,2024-02-26,Retiré
+P0034,Point Boissons,Alimentaire,Boissons,646.22,7,784.93,F0008,243,44,2024-06-03,Disponible
+P0035,Souvenir Femme,Textile,Femme,709.48,19,934.14,F0023,196,36,2024-05-17,Rupture
+P0036,Dent Papeterie,Bureautique,Papeterie,526.57,7,913.91,F0028,394,11,2025-08-18,Rupture
+P0037,Interroger Papeterie,Bureautique,Papeterie,644.27,19,973.35,F0002,285,20,2025-10-05,Disponible
+P0038,Sourd Homme,Textile,Homme,642.13,19,975.19,F0018,304,25,2025-08-18,Rupture
+P0039,Rapport Électricité,Quincaillerie,Électricité,714.16,13,1212.89,F0018,228,15,2025-01-03,Retiré
+P0040,Chef Femme,Textile,Femme,211.06,7,359.63,F0009,392,38,2025-08-12,Rupture
+P0041,Serrer Mobilier,Bureautique,Mobilier,354.7,19,486.45,F0009,171,25,2024-10-29,Retiré
+P0042,Étoile Ordinateurs,Électronique,Ordinateurs,124.91,13,201.9,F0023,109,9,2024-02-23,Rupture
+P0043,Seul Femme,Textile,Femme,436.38,13,539.96,F0027,215,29,2024-04-22,Retiré
+P0044,Chien Accessoires audio,Électronique,Accessoires audio,307.4,7,542.76,F0010,385,29,2024-07-27,Rupture
+P0045,Asseoir Électricité,Quincaillerie,Électricité,589.03,19,1024.14,F0016,112,22,2025-06-30,Rupture
+P0046,Hasard Homme,Textile,Homme,314.14,19,504.98,F0013,370,15,2024-07-29,Rupture
+P0047,Jardin Informatique,Bureautique,Informatique,429.63,13,668.13,F0022,13,10,2025-04-27,Retiré
+P0048,Maître Homme,Textile,Homme,694.15,7,853.92,F0013,167,18,2025-01-31,Rupture
+P0049,Lier Snacks,Alimentaire,Snacks,610.18,13,834.09,F0027,215,21,2025-08-31,Disponible
+P0050,Visible Homme,Textile,Homme,600.47,7,1080.81,F0012,114,46,2024-11-06,Disponible
+P0051,Près Ordinateurs,Électronique,Ordinateurs,759.94,7,1294.59,F0020,78,20,2023-11-09,Disponible
+P0052,Pur Enfant,Textile,Enfant,95.94,7,141.9,F0009,392,28,2024-09-02,Disponible
+P0053,Achever Électricité,Quincaillerie,Électricité,771.17,19,978.4,F0027,83,24,2024-04-19,Disponible
+P0054,Père Outils,Quincaillerie,Outils,743.47,19,1194.32,F0013,203,50,2025-08-03,Disponible
+P0055,Fils Accessoires audio,Électronique,Accessoires audio,554.04,19,745.58,F0023,395,24,2025-08-12,Retiré
+P0056,Salut Outils,Quincaillerie,Outils,638.0,19,1065.19,F0012,272,32,2024-07-12,Retiré
+P0057,Enfant Boissons,Alimentaire,Boissons,407.24,13,491.78,F0014,421,36,2024-02-03,Disponible
+P0058,Pays Femme,Textile,Femme,510.29,13,828.91,F0014,90,38,2024-08-30,Retiré
+P0059,Mort Produits frais,Alimentaire,Produits frais,647.52,19,1077.98,F0015,223,42,2024-01-06,Rupture
+P0060,Indiquer Boissons,Alimentaire,Boissons,665.43,7,909.88,F0015,124,34,2024-04-19,Retiré
+P0061,Claire Électricité,Quincaillerie,Électricité,306.3,7,458.4,F0011,93,36,2023-12-19,Disponible
+P0062,Naissance Snacks,Alimentaire,Snacks,275.57,19,446.62,F0009,284,5,2024-10-15,Retiré
+P0063,Gagner Papeterie,Bureautique,Papeterie,196.88,13,293.97,F0025,123,49,2025-04-14,Rupture
+P0064,Tant Femme,Textile,Femme,635.38,7,874.63,F0013,354,20,2025-07-12,Rupture
+P0065,Oui Peinture,Quincaillerie,Peinture,381.24,19,536.12,F0024,281,26,2024-05-14,Rupture
+P0066,Accrocher Femme,Textile,Femme,248.77,7,316.53,F0007,161,12,2025-09-15,Retiré
+P0067,Verre Électricité,Quincaillerie,Électricité,152.19,7,250.07,F0009,370,42,2025-03-15,Retiré
+P0068,Fauteuil Peinture,Quincaillerie,Peinture,784.51,7,1080.86,F0012,91,24,2023-12-25,Disponible
+P0069,Prouver Outils,Quincaillerie,Outils,223.08,7,341.76,F0023,483,13,2024-04-09,Retiré
+P0070,Public Homme,Textile,Homme,698.81,19,957.79,F0016,225,26,2024-08-18,Disponible
+P0071,Impossible Téléphones,Électronique,Téléphones,753.15,13,955.33,F0003,205,36,2024-05-16,Disponible
+P0072,Faim Électricité,Quincaillerie,Électricité,550.73,7,710.18,F0019,485,24,2023-11-28,Disponible
+P0073,Retour Papeterie,Bureautique,Papeterie,448.67,13,701.63,F0026,316,19,2024-07-05,Retiré
+P0074,Fruit Femme,Textile,Femme,727.26,13,1248.05,F0014,156,41,2024-10-23,Retiré
+P0075,Sorte Accessoires audio,Électronique,Accessoires audio,768.29,7,1358.76,F0007,320,18,2025-02-04,Rupture
+P0076,Briser Ordinateurs,Électronique,Ordinateurs,195.69,19,243.64,F0001,209,33,2024-05-09,Retiré
+P0077,Compagnie Peinture,Quincaillerie,Peinture,236.55,7,324.75,F0010,359,34,2024-02-24,Disponible
+P0078,Confondre Mobilier,Bureautique,Mobilier,631.32,19,980.99,F0026,478,17,2024-04-13,Rupture
+P0079,Achever Accessoires audio,Électronique,Accessoires audio,183.72,7,320.6,F0027,72,9,2024-12-15,Disponible
+P0080,Tout Mobilier,Bureautique,Mobilier,478.06,19,837.9,F0015,63,34,2024-09-22,Retiré
+P0081,Doucement Produits frais,Alimentaire,Produits frais,324.99,13,487.58,F0016,224,10,2023-11-05,Retiré
+P0082,Imposer Téléphones,Électronique,Téléphones,588.95,19,795.21,F0003,117,48,2025-02-06,Retiré
+P0083,Recevoir Outils,Quincaillerie,Outils,799.66,19,1353.71,F0019,20,16,2025-03-16,Rupture
+P0084,Longtemps Électricité,Quincaillerie,Électricité,356.57,13,466.71,F0019,223,45,2025-02-28,Rupture
+P0085,Que Téléphones,Électronique,Téléphones,281.63,13,392.21,F0004,439,15,2023-11-27,Rupture
+P0086,Papa Enfant,Textile,Enfant,398.9,19,704.9,F0027,389,40,2024-07-30,Disponible
+P0087,Trembler Homme,Textile,Homme,255.04,13,323.79,F0025,206,37,2024-11-20,Disponible
+P0088,Selon Peinture,Quincaillerie,Peinture,333.53,7,503.99,F0020,387,36,2024-12-30,Retiré
+P0089,Malade Homme,Textile,Homme,166.83,19,213.31,F0010,224,49,2025-01-01,Rupture
+P0090,Vin Ordinateurs,Électronique,Ordinateurs,778.65,19,1307.81,F0023,81,24,2024-04-13,Retiré
+P0091,Liberté Accessoires audio,Électronique,Accessoires audio,329.35,7,591.3,F0030,58,34,2025-02-15,Disponible
+P0092,Briller Mobilier,Bureautique,Mobilier,746.46,13,1123.66,F0009,212,35,2024-10-18,Rupture
+P0093,Battre Mobilier,Bureautique,Mobilier,443.26,13,582.61,F0020,260,13,2024-07-30,Disponible
+P0094,Compter Snacks,Alimentaire,Snacks,275.2,19,374.36,F0001,144,24,2024-10-04,Retiré
+P0095,Parler Électricité,Quincaillerie,Électricité,394.26,7,578.75,F0016,176,26,2025-08-19,Retiré
+P0096,Donner Peinture,Quincaillerie,Peinture,367.0,13,631.89,F0023,122,41,2025-05-06,Rupture
+P0097,Rêver Mobilier,Bureautique,Mobilier,39.7,19,58.91,F0030,415,29,2023-11-02,Rupture
+P0098,Paraître Mobilier,Bureautique,Mobilier,772.04,7,1159.12,F0019,169,11,2025-01-24,Rupture
+P0099,Ordre Accessoires audio,Électronique,Accessoires audio,728.8,7,1190.47,F0014,445,46,2024-03-18,Disponible
+P0100,Faible Téléphones,Électronique,Téléphones,626.31,13,878.8,F0023,203,46,2025-06-02,Disponible
+P0101,Couper Produits frais,Alimentaire,Produits frais,688.18,13,1219.79,F0021,367,36,2024-07-05,Retiré
+P0102,Fin Accessoires audio,Électronique,Accessoires audio,59.39,19,95.66,F0010,116,10,2024-12-03,Rupture
+P0103,Recherche Accessoires audio,Électronique,Accessoires audio,564.59,7,827.81,F0023,153,6,2024-08-23,Disponible
+P0104,Nul Boissons,Alimentaire,Boissons,238.23,13,347.44,F0008,271,31,2024-01-18,Retiré
+P0105,Jusque Papeterie,Bureautique,Papeterie,144.18,19,248.35,F0020,349,20,2025-09-01,Rupture
+P0106,Lueur Outils,Quincaillerie,Outils,189.59,19,256.4,F0009,341,5,2025-02-08,Rupture
+P0107,Appel Produits frais,Alimentaire,Produits frais,439.55,7,643.96,F0012,300,24,2024-10-07,Retiré
+P0108,Entraîner Enfant,Textile,Enfant,203.83,13,268.96,F0013,436,35,2025-04-18,Disponible
+P0109,Lorsque Mobilier,Bureautique,Mobilier,459.68,19,633.22,F0023,151,6,2025-07-06,Retiré
+P0110,Imposer Femme,Textile,Femme,11.44,19,19.07,F0002,466,43,2024-05-25,Retiré
+P0111,Taille Femme,Textile,Femme,621.71,7,972.5,F0012,112,45,2024-04-28,Disponible
+P0112,Calmer Peinture,Quincaillerie,Peinture,543.82,19,903.0,F0022,429,13,2025-08-14,Retiré
+P0113,Rose Accessoires audio,Électronique,Accessoires audio,518.84,13,868.11,F0002,296,28,2023-12-16,Retiré
+P0114,Ordre Papeterie,Bureautique,Papeterie,728.15,13,1200.35,F0006,102,13,2024-03-25,Retiré
+P0115,Enfance Produits frais,Alimentaire,Produits frais,403.93,13,685.99,F0009,467,35,2024-10-16,Rupture
+P0116,De Boissons,Alimentaire,Boissons,377.32,7,484.65,F0008,440,48,2024-01-09,Retiré
+P0117,Quel Enfant,Textile,Enfant,295.79,13,357.42,F0018,63,34,2024-06-27,Rupture
+P0118,Tempête Produits frais,Alimentaire,Produits frais,307.92,19,543.22,F0004,345,19,2024-04-23,Rupture
+P0119,Présent Accessoires audio,Électronique,Accessoires audio,707.97,19,988.9,F0020,113,46,2025-03-31,Disponible
+P0120,Froid Enfant,Textile,Enfant,245.24,13,311.46,F0002,484,7,2023-10-24,Rupture
+P0121,Indiquer Homme,Textile,Homme,82.27,19,105.42,F0015,189,47,2024-02-21,Retiré
+P0122,Trait Peinture,Quincaillerie,Peinture,471.94,19,610.08,F0014,335,11,2024-01-25,Rupture
+P0123,Réveiller Peinture,Quincaillerie,Peinture,751.55,13,916.61,F0012,111,33,2024-06-27,Rupture
+P0124,Ceci Mobilier,Bureautique,Mobilier,83.99,19,119.3,F0029,500,46,2024-03-24,Rupture
+P0125,Crier Téléphones,Électronique,Téléphones,224.33,7,396.93,F0027,232,10,2023-10-27,Retiré
+P0126,Comment Informatique,Bureautique,Informatique,513.4,7,631.66,F0011,124,13,2024-09-29,Retiré
+P0127,Puisque Papeterie,Bureautique,Papeterie,664.71,19,880.27,F0007,416,19,2024-03-21,Rupture
+P0128,Mois Informatique,Bureautique,Informatique,7.25,7,13.0,F0018,128,16,2024-06-01,Disponible
+P0129,Payer Ordinateurs,Électronique,Ordinateurs,16.81,7,26.11,F0001,89,21,2024-10-13,Disponible
+P0130,Hasard Informatique,Bureautique,Informatique,339.66,7,559.56,F0016,229,28,2025-02-26,Retiré
+P0131,Tout Outils,Quincaillerie,Outils,364.34,7,643.88,F0002,372,47,2025-05-07,Retiré
+P0132,Pierre Snacks,Alimentaire,Snacks,516.46,7,638.6,F0016,433,30,2025-02-07,Rupture
+P0133,Embrasser Téléphones,Électronique,Téléphones,571.36,13,710.83,F0003,164,43,2025-04-09,Disponible
+P0134,Construire Ordinateurs,Électronique,Ordinateurs,223.64,19,346.91,F0023,166,29,2025-01-18,Retiré
+P0135,Observer Peinture,Quincaillerie,Peinture,365.7,19,533.23,F0026,359,12,2025-02-16,Retiré
+P0136,Intelligence Électricité,Quincaillerie,Électricité,693.07,13,1019.46,F0008,211,26,2025-02-12,Rupture
+P0137,Complètement Femme,Textile,Femme,585.04,13,851.85,F0022,130,28,2025-03-22,Disponible
+P0138,Ombre Homme,Textile,Homme,77.52,7,97.36,F0004,381,28,2024-05-01,Disponible
+P0139,Image Outils,Quincaillerie,Outils,471.24,19,724.3,F0022,62,31,2024-04-24,Rupture
+P0140,Idée Enfant,Textile,Enfant,45.9,13,71.62,F0012,53,41,2024-07-20,Retiré
+P0141,Espoir Papeterie,Bureautique,Papeterie,527.11,7,900.5,F0012,432,40,2025-02-21,Rupture
+P0142,Drôle Téléphones,Électronique,Téléphones,461.41,13,787.67,F0025,419,44,2024-05-30,Retiré
+P0143,Espérer Outils,Quincaillerie,Outils,489.15,19,830.42,F0009,14,16,2025-04-18,Rupture
+P0144,Crainte Snacks,Alimentaire,Snacks,284.06,7,489.13,F0019,336,30,2024-06-10,Disponible
+P0145,Horizon Informatique,Bureautique,Informatique,508.37,7,638.03,F0017,110,29,2024-03-07,Rupture
+P0146,Trop Femme,Textile,Femme,130.14,13,212.51,F0025,482,41,2025-05-21,Retiré
+P0147,Terminer Ordinateurs,Électronique,Ordinateurs,128.69,19,158.27,F0003,139,33,2024-10-10,Retiré
+P0148,Accord Femme,Textile,Femme,487.63,13,665.08,F0025,262,12,2025-03-09,Rupture
+P0149,Cour Homme,Textile,Homme,230.18,19,358.13,F0017,341,24,2024-05-09,Disponible
+P0150,Signer Mobilier,Bureautique,Mobilier,787.63,7,948.79,F0010,484,18,2024-06-22,Disponible
+P0151,Trop Snacks,Alimentaire,Snacks,265.86,7,398.37,F0014,89,13,2024-12-16,Rupture
+P0152,Pauvre Électricité,Quincaillerie,Électricité,187.94,19,319.5,F0026,181,9,2025-01-16,Rupture
+P0153,Moitié Téléphones,Électronique,Téléphones,19.9,7,34.17,F0019,219,41,2024-04-28,Rupture
+P0154,Comme Femme,Textile,Femme,96.56,7,171.85,F0006,410,44,2025-04-17,Rupture
+P0155,Arrivée Boissons,Alimentaire,Boissons,352.19,7,474.04,F0019,205,38,2023-11-08,Disponible
+P0156,Précéder Femme,Textile,Femme,597.91,7,836.98,F0006,39,37,2024-12-02,Retiré
+P0157,Quoi Accessoires audio,Électronique,Accessoires audio,410.41,13,578.95,F0027,330,14,2023-12-15,Disponible
+P0158,Autrefois Ordinateurs,Électronique,Ordinateurs,208.49,7,325.54,F0025,388,46,2024-10-28,Disponible
+P0159,Pauvre Informatique,Bureautique,Informatique,397.82,19,658.76,F0015,348,41,2025-03-05,Retiré
+P0160,Absence Peinture,Quincaillerie,Peinture,692.08,19,961.77,F0015,34,35,2024-03-05,Rupture
+P0161,Guerre Snacks,Alimentaire,Snacks,475.18,13,714.86,F0010,236,33,2025-06-03,Disponible
+P0162,Quitter Téléphones,Électronique,Téléphones,666.2,7,1057.13,F0028,46,44,2024-11-24,Retiré
+P0163,Monsieur Peinture,Quincaillerie,Peinture,372.86,19,660.91,F0024,458,7,2024-02-21,Rupture
+P0164,Saint Électricité,Quincaillerie,Électricité,154.65,19,229.71,F0005,490,8,2023-12-11,Rupture
+P0165,Transformer Téléphones,Électronique,Téléphones,786.0,7,1181.15,F0006,20,20,2023-12-25,Retiré
+P0166,Interroger Femme,Textile,Femme,421.63,19,546.12,F0012,469,23,2025-05-12,Rupture
+P0167,Simple Femme,Textile,Femme,544.72,7,911.61,F0021,171,9,2024-03-27,Rupture
+P0168,Livre Accessoires audio,Électronique,Accessoires audio,544.31,13,735.47,F0028,336,43,2024-02-17,Disponible
+P0169,Saluer Boissons,Alimentaire,Boissons,468.28,7,819.51,F0010,495,46,2024-06-30,Retiré
+P0170,Affaire Homme,Textile,Homme,478.06,7,662.47,F0013,329,26,2023-12-21,Disponible
+P0171,Achever Outils,Quincaillerie,Outils,518.59,13,780.53,F0001,185,24,2024-11-29,Disponible
+P0172,Enfermer Mobilier,Bureautique,Mobilier,758.4,13,997.45,F0005,79,9,2024-07-19,Rupture
+P0173,Devenir Accessoires audio,Électronique,Accessoires audio,617.85,19,1069.01,F0002,338,26,2025-08-04,Retiré
+P0174,Époque Informatique,Bureautique,Informatique,304.49,7,398.43,F0023,394,44,2025-05-03,Disponible
+P0175,Retirer Homme,Textile,Homme,331.63,19,541.14,F0015,312,23,2023-10-18,Retiré
+P0176,Trait Homme,Textile,Homme,429.54,13,764.31,F0026,240,17,2023-12-30,Rupture
+P0177,Année Peinture,Quincaillerie,Peinture,372.04,13,620.14,F0017,270,31,2024-08-13,Disponible
+P0178,Compte Informatique,Bureautique,Informatique,115.03,13,141.64,F0016,447,28,2024-10-20,Retiré
+P0179,Si Accessoires audio,Électronique,Accessoires audio,677.48,7,928.85,F0025,82,22,2024-10-18,Rupture
+P0180,Traîner Outils,Quincaillerie,Outils,665.68,7,1176.82,F0008,418,33,2025-07-30,Rupture
+P0181,Refuser Téléphones,Électronique,Téléphones,47.34,19,67.43,F0013,41,28,2025-09-19,Disponible
+P0182,Le Téléphones,Électronique,Téléphones,745.01,19,1184.55,F0026,74,13,2025-04-22,Disponible
+P0183,Exécuter Snacks,Alimentaire,Snacks,558.38,7,924.29,F0016,229,44,2024-01-04,Disponible
+P0184,Douze Ordinateurs,Électronique,Ordinateurs,208.46,7,318.79,F0024,311,38,2023-11-29,Rupture
+P0185,Endroit Téléphones,Électronique,Téléphones,193.92,7,238.26,F0014,327,44,2024-10-23,Rupture
+P0186,Courir Ordinateurs,Électronique,Ordinateurs,670.17,13,1044.15,F0001,323,37,2025-09-03,Retiré
+P0187,Train Informatique,Bureautique,Informatique,119.14,13,143.08,F0012,123,41,2024-05-17,Rupture
+P0188,Affirmer Informatique,Bureautique,Informatique,536.23,19,957.06,F0003,488,38,2024-12-21,Retiré
+P0189,Vêtement Électricité,Quincaillerie,Électricité,445.55,13,768.13,F0002,325,29,2024-05-11,Rupture
+P0190,Soir Produits frais,Alimentaire,Produits frais,17.91,7,25.2,F0024,336,45,2025-06-26,Disponible
+P0191,Condamner Électricité,Quincaillerie,Électricité,606.56,7,744.01,F0018,173,46,2024-10-01,Disponible
+P0192,Voie Enfant,Textile,Enfant,385.43,7,650.18,F0003,366,34,2025-05-25,Disponible
+P0193,Cheval Boissons,Alimentaire,Boissons,39.83,7,68.96,F0011,477,24,2024-10-06,Retiré
+P0194,Précis Enfant,Textile,Enfant,381.35,7,629.98,F0007,146,27,2025-06-14,Disponible
+P0195,Autrefois Snacks,Alimentaire,Snacks,103.96,13,152.01,F0013,380,33,2024-11-14,Rupture
+P0196,Retourner Boissons,Alimentaire,Boissons,399.48,13,567.42,F0026,265,22,2024-04-27,Disponible
+P0197,Fauteuil Homme,Textile,Homme,347.33,7,530.47,F0011,52,10,2025-01-19,Rupture
+P0198,Partie Snacks,Alimentaire,Snacks,359.5,19,523.31,F0023,227,27,2023-10-20,Rupture
+P0199,Commencement Accessoires audio,Électronique,Accessoires audio,696.68,13,1093.03,F0014,140,45,2024-12-29,Disponible
+P0200,Tandis que Accessoires audio,Électronique,Accessoires audio,511.82,13,771.75,F0024,347,15,2024-06-24,Disponible
