@@ -15,6 +15,14 @@ export default function FactureDataTable() {
     const [selectedFacture, setSelectedFacture] = useState(null);
     const tableRef = useRef(null);
     const dataTableRef = useRef(null);
+    const [isMobile, setIsMobile] = useState(window.innerWidth < 813);
+
+    useEffect(() => {
+        console.log(window.innerWidth);
+        const handleResize = () => setIsMobile(window.innerWidth < 813);
+        window.addEventListener('resize', handleResize);
+        return () => window.removeEventListener('resize', handleResize);
+    }, []);
 
     const loadCSV = (file, setter) => {
         Papa.parse(`${process.env.PUBLIC_URL}/data/${file}`, {
@@ -209,6 +217,8 @@ export default function FactureDataTable() {
                                     >
                                         <thead>
                                             <tr>
+
+                                                {isMobile && <th>Action</th>}
                                                 <th>N° Facture</th>
                                                 <th>Code Client</th>
                                                 <th>Date</th>
@@ -218,7 +228,8 @@ export default function FactureDataTable() {
                                                 <th>Montant HT</th>
                                                 <th>Montant TTC</th>
                                                 <th>Devise</th>
-                                                <th>Action</th>
+
+                                                {!isMobile && <th>Action</th>}
 
                                             </tr>
                                         </thead>
@@ -226,37 +237,86 @@ export default function FactureDataTable() {
                                             {factures.map((facture, index) => {
                                                 const client = clients.find(c => c.code_client === facture.code_client);
                                                 return (
-                                                    <tr key={index}>
-                                                        <td>{facture.num_facture}</td>
-                                                        <td>{client?.nom_complet || facture.code_client}</td>
-                                                        <td>{facture.date_facture}</td>
-                                                        <td>{facture.mode_paiement}</td>
-                                                        <td>
-                                                            <span className={`badge bg-${getStatusBadge(facture.statut)}`}>
-                                                                {facture.statut}
-                                                            </span>
-                                                        </td>
-                                                        <td>{facture['remise_globale_%']}%</td>
-                                                        <td>
-                                                            {facture.montant_total_ht?.toLocaleString('fr-FR', {
-                                                                minimumFractionDigits: 2,
-                                                                maximumFractionDigits: 2
-                                                            })}
-                                                        </td>
-                                                        <td>
-                                                            {facture.montant_total_ttc?.toLocaleString('fr-FR', {
-                                                                minimumFractionDigits: 2,
-                                                                maximumFractionDigits: 2
-                                                            })}
-                                                        </td>
-                                                        <td>{facture.devise}</td>
 
-                                                        <td>
-                                                            <button className="btn btn-info btn-sm " onClick={() => openModal(facture)}>
-                                                                <FaEye />
-                                                            </button>
-                                                        </td>
+                                                    <tr key={index}>
+                                                        {isMobile ? (
+                                                            <>
+                                                                <td>
+                                                                    <button className="btn btn-info btn-sm" onClick={() => openModal(facture)}>
+                                                                        <FaEye />
+                                                                    </button>
+                                                                </td>
+                                                                <td>{facture.num_facture}</td>
+                                                                <td>{client?.nom_complet || facture.code_client}</td>
+                                                                <td>{facture.date_facture}</td>
+                                                                <td>{facture.mode_paiement}</td>
+                                                                <td>
+                                                                    <span className={`badge bg-${getStatusBadge(facture.statut)}`}>
+                                                                        {facture.statut}
+                                                                    </span>
+                                                                </td>
+                                                                <td>{facture['remise_globale_%']}%</td>
+                                                                <td>{facture.montant_total_ht?.toLocaleString('fr-FR', { minimumFractionDigits: 2, maximumFractionDigits: 2 })}</td>
+                                                                <td>{facture.montant_total_ttc?.toLocaleString('fr-FR', { minimumFractionDigits: 2, maximumFractionDigits: 2 })}</td>
+                                                                <td>{facture.devise}</td>
+                                                            </>
+                                                        ) : (
+                                                            <>
+                                                                <td>{facture.num_facture}</td>
+                                                                <td>{client?.nom_complet || facture.code_client}</td>
+                                                                <td>{facture.date_facture}</td>
+                                                                <td>{facture.mode_paiement}</td>
+                                                                <td>
+                                                                    <span className={`badge bg-${getStatusBadge(facture.statut)}`}>
+                                                                        {facture.statut}
+                                                                    </span>
+                                                                </td>
+                                                                <td>{facture['remise_globale_%']}%</td>
+                                                                <td>{facture.montant_total_ht?.toLocaleString('fr-FR', { minimumFractionDigits: 2, maximumFractionDigits: 2 })}</td>
+                                                                <td>{facture.montant_total_ttc?.toLocaleString('fr-FR', { minimumFractionDigits: 2, maximumFractionDigits: 2 })}</td>
+                                                                <td>{facture.devise}</td>
+                                                                <td>
+                                                                    <button className="btn btn-info btn-sm" onClick={() => openModal(facture)}>
+                                                                        <FaEye />
+                                                                    </button>
+                                                                </td>
+                                                            </>
+                                                        )}
                                                     </tr>
+
+
+
+                                                    // <tr key={index}>
+                                                    //     <td>{facture.num_facture}</td>
+                                                    //     <td>{client?.nom_complet || facture.code_client}</td>
+                                                    //     <td>{facture.date_facture}</td>
+                                                    //     <td>{facture.mode_paiement}</td>
+                                                    //     <td>
+                                                    //         <span className={`badge bg-${getStatusBadge(facture.statut)}`}>
+                                                    //             {facture.statut}
+                                                    //         </span>
+                                                    //     </td>
+                                                    //     <td>{facture['remise_globale_%']}%</td>
+                                                    //     <td>
+                                                    //         {facture.montant_total_ht?.toLocaleString('fr-FR', {
+                                                    //             minimumFractionDigits: 2,
+                                                    //             maximumFractionDigits: 2
+                                                    //         })}
+                                                    //     </td>
+                                                    //     <td>
+                                                    //         {facture.montant_total_ttc?.toLocaleString('fr-FR', {
+                                                    //             minimumFractionDigits: 2,
+                                                    //             maximumFractionDigits: 2
+                                                    //         })}
+                                                    //     </td>
+                                                    //     <td>{facture.devise}</td>
+
+                                                    //     <td>
+                                                    //         <button className="btn btn-info btn-sm " onClick={() => openModal(facture)}>
+                                                    //             <FaEye />
+                                                    //         </button>
+                                                    //     </td>
+                                                    // </tr>
                                                 )
                                             }
 
@@ -265,6 +325,8 @@ export default function FactureDataTable() {
                                         </tbody>
                                         <tfoot>
                                             <tr>
+
+                                                {isMobile && <th>Action</th>}
                                                 <th>N° Facture</th>
                                                 <th>Code Client</th>
                                                 <th>Date</th>
@@ -274,7 +336,8 @@ export default function FactureDataTable() {
                                                 <th>Montant HT</th>
                                                 <th>Montant TTC</th>
                                                 <th>Devise</th>
-                                                <th>Action</th>
+
+                                                {!isMobile && <th>Action</th>}
 
                                             </tr>
                                         </tfoot>
@@ -287,8 +350,136 @@ export default function FactureDataTable() {
             </section>
 
             {/* Modal facture complète */}
+{showModal && selectedFacture && (
+  <div
+    className="modal fade show d-block"
+    style={{
+      backgroundColor: "rgba(0, 0, 0, 0.5)",
+      overflowY: "auto",
+      padding: "1rem",
+    }}
+  >
+    <div
+      className="modal-dialog modal-dialog-centered modal-fullscreen-sm-down modal-lg"
+      style={{ maxWidth: "95%", width: "100%" }}
+    >
+      <div className="modal-content" style={{ borderRadius: "10px" }}>
+        <div className="modal-header flex-wrap">
+          <h5 className="modal-title text-truncate">
+            Facture {selectedFacture.num_facture}
+          </h5>
+          <button
+            type="button"
+            className="btn-close"
+            onClick={closeModal}
+          ></button>
+        </div>
 
-            {showModal && selectedFacture && (
+        <div
+          className="modal-body"
+          style={{
+            maxHeight: "75vh",
+            overflowY: "auto",
+            fontSize: "0.95rem",
+          }}
+        >
+          <div className="row g-2">
+            <div className="col-12 col-md-6">
+              <p>
+                <strong>Client:</strong>{" "}
+                {clients.find(
+                  (c) => c.code_client === selectedFacture.code_client
+                )?.nom_complet || selectedFacture.code_client}
+              </p>
+              <p>
+                <strong>Date:</strong> {selectedFacture.date_facture}
+              </p>
+              <p>
+                <strong>Mode paiement:</strong>{" "}
+                {selectedFacture.mode_paiement}
+              </p>
+            </div>
+            <div className="col-12 col-md-6">
+              <p>
+                <strong>Statut:</strong>{" "}
+                <span
+                  className={`badge bg-${getStatusBadge(
+                    selectedFacture.statut
+                  )}`}
+                >
+                  {selectedFacture.statut}
+                </span>
+              </p>
+              <p>
+                <strong>Remise:</strong>{" "}
+                {selectedFacture["remise_globale_%"] || 0}%
+              </p>
+            </div>
+          </div>
+
+          <div className="table-responsive mt-3">
+            <table className="table table-sm table-bordered align-middle">
+              <thead className="table-light text-center">
+                <tr>
+                  <th>Produit</th>
+                  <th>Qté</th>
+                  <th>Prix Unitaire</th>
+                  <th>Montant TTC</th>
+                </tr>
+              </thead>
+              <tbody>
+                {factureDetails
+                  .filter((d) => d.num_facture === selectedFacture.num_facture)
+                  .map((d, i) => {
+                    const prod = produits.find(
+                      (p) => p.code_produit === d.code_produit
+                    );
+                    return (
+                      <tr key={i}>
+                        <td>{prod?.désignation || d.code_produit}</td>
+                        <td className="text-center">{d.quantité}</td>
+                        <td className="text-end">
+                          {d.prix_unitaire_ht.toLocaleString("fr-FR", {
+                            minimumFractionDigits: 2,
+                          })}
+                        </td>
+                        <td className="text-end">
+                          {d.montant_ttc.toLocaleString("fr-FR", {
+                            minimumFractionDigits: 2,
+                          })}
+                        </td>
+                      </tr>
+                    );
+                  })}
+              </tbody>
+              <tfoot>
+                <tr className="fw-bold">
+                  <td colSpan={2}></td>
+                  <td className="text-end">Total TTC</td>
+                  <td className="text-end">
+                    {selectedFacture.montant_total_ttc.toLocaleString("fr-FR")}{" "}
+                    {selectedFacture.devise}
+                  </td>
+                </tr>
+              </tfoot>
+            </table>
+          </div>
+        </div>
+
+        <div className="modal-footer d-flex flex-wrap justify-content-center gap-2">
+          <button className="btn btn-secondary" onClick={closeModal}>
+            Fermer
+          </button>
+          <button className="btn btn-primary" onClick={downloadPDF}>
+            Télécharger PDF
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+)}
+
+            {/* {showModal && selectedFacture && (
                 <div className="modal fade show d-block" style={{ backgroundColor: "rgba(0,0,0,0.5)" }}>
                     <div className="modal-dialog modal-lg">
                         <div className="modal-content">
@@ -336,7 +527,7 @@ export default function FactureDataTable() {
                         </div>
                     </div>
                 </div>
-            )}
+            )} */}
         </div>
     );
 }

@@ -1,0 +1,14 @@
+table.dataTable.dtr-inline.collapsed>tbody>tr>td.dtr-control:before {
+  z-index: 1;
+}
+
+table.dataTable tbody tr {
+  position: relative;
+  z-index: 1;
+}
+
+.btn-info {
+  position: relative;
+  z-index: 9999 !important;
+  pointer-events: auto !important;
+}
